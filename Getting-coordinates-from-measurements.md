@@ -1,4 +1,3 @@
-# Getting coordinates from measurements
 
 ```python
 # coordinates in pixels of the original vector graphics file
